@@ -8,6 +8,8 @@ The assistant allows users to search photos in natural language (English or othe
 ## 🎥 Demo
 [Screencast from 2026-11-14 23-29-16.webm](https://github.com/user-attachments/assets/3ee95f7d-ea14-4379-932a-9f98f469dce5)
 
+Note: Semantic search relies on CLIP vector similarity rather than strict keyword filtering—so top results match the exact subject (cats), followed by semantically close concepts (dogs) when the library has fewer exact matches.
+
 ---
 ## Architecture
 
