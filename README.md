@@ -4,6 +4,8 @@ An intelligent conversational agent and interactive web application powered by *
 
 The assistant allows users to search photos in natural language (English or other languages), automatically create and manage albums, view interactive galleries directly in the chat, and supervise sensitive operations through Human-in-the-Loop confirmation checkpoints.
 
+[Screencast from 2026-11-14 23-29-16.webm](https://github.com/user-attachments/assets/3ee95f7d-ea14-4379-932a-9f98f469dce5)
+
 ---
 ## Architecture
 
